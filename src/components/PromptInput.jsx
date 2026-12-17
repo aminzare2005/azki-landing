@@ -49,7 +49,10 @@ export default function PromptInput({
 
       <p className="mascot-showcase-hint">
         <MousePointerClick size={14} strokeWidth={1.75} />
-        <span>موس را روی صفحه حرکت دهید و برای واکنش، روی کاراکتر کلیک کنید</span>
+        <span className="hint-desktop">
+          موس را روی صفحه حرکت دهید و برای واکنش، روی کاراکتر کلیک کنید
+        </span>
+        <span className="hint-mobile">کاراکتر اینترکتیو هست، روش کلیک کن</span>
       </p>
     </div>
   );
