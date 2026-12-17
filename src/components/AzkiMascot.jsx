@@ -1,5 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
-import { Rive } from '@rive-app/canvas';
+import { Rive, RuntimeLoader } from '@rive-app/canvas';
+
+RuntimeLoader.setWasmUrl('/rive.wasm');
 
 let cachedRivPromise = null;
 function getRivBuffer() {
@@ -42,7 +44,7 @@ const AzkiMascot = forwardRef(function AzkiMascot(
           buffer: buf.slice(0),
           canvas,
           autoplay: true,
-          stateMachines: 'SM',
+          stateMachine: 'SM',
           onLoad: () => {
             if (disposed || !instance) return;
             instance.resizeDrawingSurfaceToCanvas();
