@@ -1170,3 +1170,117 @@ main {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* HQ4-style Bottom-Right Preview Popup */
+.hq-preview-popup {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 60;
+  width: 300px;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-bottom-width: 6px;
+  border-radius: 16px;
+  padding: 16px;
+  direction: rtl;
+  text-align: right;
+}
+
+.hq-popup-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hq-preview-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 8px;
+  background: rgba(198, 202, 255, 0.5);
+  border: 2px solid #003adb;
+  border-bottom-width: 4px;
+  color: #003adb;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.hq-preview-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #003adb;
+  animation: hq-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes hq-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.hq-popup-close {
+  width: 30px;
+  height: 32px;
+  border-radius: 8px;
+  background: #faf9f6;
+  border: 2px solid #dedbd6;
+  border-bottom-width: 4px;
+  color: #414141;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hq-popup-close:hover {
+  background: #f1efe9;
+  border-color: #c8c4bc;
+}
+
+.hq-preview-popup h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.hq-preview-popup p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #414141;
+}
+
+.hint-mobile {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hint-desktop {
+    display: none;
+  }
+  .hint-mobile {
+    display: inline;
+  }
+  .hq-preview-popup {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+  }
+}
