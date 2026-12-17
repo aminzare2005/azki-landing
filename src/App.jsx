@@ -2,6 +2,7 @@ import { Phone } from 'lucide-react';
 import AzkiBrandLogo from './components/AzkiBrandLogo.jsx';
 import GradientMeshBackground from './components/GradientMeshBackground.jsx';
 import Hero from './components/Hero.jsx';
+import PreviewPopup from './components/PreviewPopup.jsx';
 
 export default function App() {
   return (
@@ -36,6 +37,8 @@ export default function App() {
         <GradientMeshBackground />
         <Hero />
       </main>
+
+      <PreviewPopup />
     </>
   );
 }
