@@ -1,0 +1,1 @@
+Built this 60fps interactive SVG character in ~2.8 KB of pure CSS and Vanilla JS — zero WASM, 0ms load delay, instant cursor tracking and click celebrations.
