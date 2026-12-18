@@ -1,10 +1,14 @@
+import { useState } from 'react';
 import { Phone } from 'lucide-react';
 import AzkiBrandLogo from './components/AzkiBrandLogo.jsx';
+import EngineSwitcher from './components/EngineSwitcher.jsx';
 import GradientMeshBackground from './components/GradientMeshBackground.jsx';
 import Hero from './components/Hero.jsx';
 import PreviewPopup from './components/PreviewPopup.jsx';
 
 export default function App() {
+  const [engine, setEngine] = useState('vanilla');
+
   return (
     <>
       <header className="navbar">
@@ -35,9 +39,10 @@ export default function App() {
 
       <main>
         <GradientMeshBackground />
-        <Hero />
+        <Hero engine={engine} />
       </main>
 
+      <EngineSwitcher engine={engine} onChange={setEngine} />
       <PreviewPopup />
     </>
   );
