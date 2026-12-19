@@ -155,7 +155,7 @@ main {
   height: 64px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
 }
 
@@ -239,32 +239,47 @@ main {
   cursor: default;
 }
 
-.btn-login {
-  font-family: inherit;
-  min-height: 38px;
-  border: 1px solid var(--azki-blue);
-  background: var(--azki-blue);
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 0.875rem;
-  padding: 8px 16px;
-  border-radius: 10px;
-  white-space: nowrap;
+.nav-socials {
+  gap: 8px;
+}
+
+.social-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 8px 28px rgba(17, 24, 39, 0.08);
+  color: var(--ink);
+  text-decoration: none;
   cursor: pointer;
-  transition: border-color 0.15s ease, background 0.15s ease;
+  transition: background 0.16s ease, transform 0.12s ease;
 }
 
-.btn-login:hover {
-  border-color: var(--azki-blue-dark);
-  background: var(--azki-blue-dark);
+.social-icon-btn:hover {
+  background: rgba(241, 245, 249, 0.95);
 }
 
-/* Hero — Flat, Editorial, High-Craft */
+.social-icon-btn:active {
+  transform: scale(0.96);
+}
+
+.social-icon-btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Hero — Centered Mascot Preview */
 .hero {
   position: relative;
   z-index: 1;
   background: transparent;
-  padding: 16px 0 32px;
+  padding: 16px 0 72px;
   width: 100%;
 }
 
@@ -281,10 +296,9 @@ main {
 }
 
 .hero-mascot-canvas {
-  width: 380px;
-  height: 380px;
-  margin-top: -52px;
-  margin-bottom: -76px;
+  width: 400px;
+  height: 400px;
+  margin: 0;
   display: block;
   cursor: pointer;
 }
@@ -1153,11 +1167,13 @@ main {
   .phone-pill {
     display: none;
   }
+  .container {
+    padding: 0 16px;
+  }
   .hero-mascot-canvas {
-    width: 300px;
-    height: 300px;
-    margin-top: -36px;
-    margin-bottom: -56px;
+    width: 310px;
+    height: 310px;
+    margin: 0;
   }
   .dock-form {
     flex-direction: column;
