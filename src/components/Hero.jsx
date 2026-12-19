@@ -1,12 +1,11 @@
 import { lazy, Suspense } from 'react';
 import AzkiMascotVanilla from './AzkiMascotVanilla.jsx';
-import PromptInput from './PromptInput.jsx';
 
 const AzkiMascot = lazy(() => import('./AzkiMascot.jsx'));
 
 export default function Hero({ engine = 'vanilla' }) {
   return (
-    <section className="hero" id="categories">
+    <section className="hero" aria-label="پیش‌نمایش کاراکتر ازکی">
       <div className="container hero-container">
         <div className="hero-mascot-wrap">
           {engine === 'rive' ? (
@@ -17,16 +16,6 @@ export default function Hero({ engine = 'vanilla' }) {
             <AzkiMascotVanilla className="hero-mascot-canvas" width={420} height={420} />
           )}
         </div>
-
-        <div className="hero-copy">
-          <h1>
-            هر سوالی دارید،
-            <br />
-            <span className="hero-accent">از دستیار هوشمند بپرسید</span>
-          </h1>
-        </div>
-
-        <PromptInput />
       </div>
     </section>
   );
